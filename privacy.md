@@ -1,160 +1,251 @@
 FILEASTRA PRIVACY POLICY
 
-Last updated: 16 November 2026
+Effective date: 3 December 2026
+Last updated: 3 December 2026
 
-Your documents are yours. FileAstra processes the files you choose on your iPhone or iPad, without uploading them to a FileAstra server. You do not need a FileAstra account, and the app does not contain advertising, third-party analytics SDKs, or cross-app tracking.
+Your documents are yours. FileAstra processes the files you choose on your iPhone or iPad. It does not upload them to a FileAstra server, because FileAstra does not operate one. You do not need a FileAstra account. The app contains no advertising, no third-party analytics or crash-reporting SDKs, and no cross-app tracking.
 
-This policy explains what the app handles locally, the limited circumstances in which information can leave your device, and the choices you have.
+This policy explains what the app handles on your device, the limited situations in which information can leave your device, how long information is kept, and the choices and rights you have. Section 15 gives a short summary.
 
 1. WHO WE ARE AND HOW TO CONTACT US
 
-FileAstra is operated by Karteek Sheri, based in India. In this policy, “FileAstra,” “we,” and “us” refer to Karteek Sheri as the app's operator.
+FileAstra is operated by Karteek Sheri, an individual developer based in India. In this policy, "FileAstra," "we," "us," and "our" refer to Karteek Sheri as the operator of the app.
 
-For privacy questions, support, requests about your personal information, or privacy complaints, contact:
+For privacy questions, requests about your personal information, or complaints, contact:
 
 Karteek Sheri
+FileAstra operator, privacy contact, and grievance contact
 Email: karteeksheri.labs@gmail.com
 Country: India
 
-This policy covers the FileAstra iOS and iPadOS app, its share extension, its Shortcuts actions, and support communications. It does not describe the separate practices of Apple, services you choose to share files with, or any website hosting this policy.
+This policy covers the FileAstra iOS and iPadOS app, its share extension, its Shortcuts actions, and support communications with us. It does not cover the separate practices of Apple, email providers, social networks, file providers, or the apps and people you choose to share files with. It also does not cover any website that hosts this policy.
 
-2. FILES AND INFORMATION PROCESSED ON YOUR DEVICE
+2. THE SHORT VERSION OF HOW FILEASTRA WORKS
 
-FileAstra accesses the content you choose to scan, import, create, or edit so it can carry out the tools you use. This may include:
+- FileAstra contains no code that sends your documents, photos, scans, extracted text, signatures, or passwords to us or to any server.
+- The app has no account system, no advertising, no analytics service, no remote configuration, and no server of its own for licence or purchase checks.
+- Tools run with Apple's on-device frameworks. Examples include Vision for text recognition, face framing, and document detection, PDFKit for PDF work, and Core Image and ImageIO for image processing.
+- The app's network activity is limited to the following: Apple's App Store services for purchases, Apple's file providers when you open a file stored in the cloud, and links or apps you choose to open.
+- FileAstra works in Airplane Mode for files already on your device.
 
-- Photos, screenshots, camera scans, PDFs, and other supported files.
-- Text recognized from images or documents, PDF form entries, handwritten signatures, annotations, and edits.
-- File information such as names, sizes, formats, page counts, and timestamps.
+3. INFORMATION PROCESSED ON YOUR DEVICE
+
+To carry out the tools you use, FileAstra accesses the content you choose to scan, import, create, or edit. This may include:
+
+- Photos, screenshots, Live Photo frames, camera scans, PDFs, and supported documents such as text, RTF, HTML, Markdown, Word, Excel, PowerPoint, Pages, Numbers, and Keynote files.
+- Text recognized from images or documents, table contents, PDF form entries, annotations, redactions, and edits.
+- Handwritten signatures you draw or capture.
+- File information such as names, sizes, formats, page counts, permissions, and timestamps.
 - Metadata already contained in selected files, such as camera details, capture dates, and embedded location information.
-- PDF passwords you enter for a requested operation.
+- Passwords you enter to add password protection to a PDF or remove it.
 
-Scanning, text recognition (OCR), image conversion, compression, PDF editing, signing, redaction, and metadata processing run on your device. We do not receive these files or their contents through normal use of these tools. We do not upload them to an AI service or use them to train AI models.
+Files can contain sensitive information, including identity documents, financial records, health information, biometric-looking images such as photos of faces, and signatures. FileAstra processes that information only as part of content you select. We do not receive it, keep a central copy of it, or use it for any purpose of our own.
 
-Files can contain sensitive information, including identity documents, financial details, health information, or signatures. That information is processed as part of the content you choose; we do not maintain a central repository of it.
+We do not use your files or their contents to train artificial-intelligence or machine-learning models. We do not send them to any artificial-intelligence service.
 
-Embedded location information is read from selected files when relevant to the tool. FileAstra does not request access to your device's live location.
+Specific features:
 
-PDF passwords are used locally. FileAstra does not send them to us or store them in saved task definitions or app preferences. Unlock PDF clears its password field after a successful operation or a document change. An unlocked output is a separate copy without the original password protection.
+Text Extractor, Table to Sheet, and searchable PDFs. These use Apple's on-device text recognition. Recognized text stays on your device unless you copy, export, or share it.
 
-3. LOCAL SETTINGS, FILES, AND TASKS
+File Guide. When you open a file in File Guide, from another app, or with "Edit with FileAstra," the app checks the file's type and basic properties to suggest a suitable tool. Those properties include whether a PDF is locked and what it permits, plus a first-page preview. This check happens locally.
 
-The app stores information locally to make its features work. This includes appearance and language preferences, cleanup and notification settings, task configurations, interrupted-task status, and the remaining balance of free task credits.
+Docs to PDF. Documents are rendered locally in a restricted, temporary web view. JavaScript is disabled. Requests to internet addresses are blocked. Only the local file you chose is loaded, and the web view does not keep cookies or website data.
 
-The Files tab uses local file records, including a file identifier, location, producing tool, and creation time, along with file details needed for display. These records help you find, preview, export, and delete generated files. They are not uploaded to a FileAstra account or analytics service.
+Passport Photo. To frame a portrait and check that only one person is in the frame, the app uses Apple's on-device face and subject detection. That detection locates the face and facial landmarks in the image. FileAstra does not perform facial recognition or identify anyone. It does not create, store, or share face templates, faceprints, or other biometric identifiers. The detection results are used only for that edit and are discarded after processing.
 
-Files passed through the share extension are temporarily copied into storage shared by FileAstra and its own extension. This allows the main app to receive your selected files. Shortcuts actions process the input you supply and return their result to the shortcut. Other actions you add to that shortcut may handle the result under their own rules.
+Camera Scanner. The camera feed is analysed locally to find document edges, steady the capture, improve low-light scans, and detect QR codes or barcodes. If the scanner detects a web link, it shows a button. The link opens only if you tap that button. The camera feed is not recorded or uploaded.
 
-4. PERMISSIONS AND YOUR CHOICES
+Wipe Metadata and Privacy Blackout. These create new copies with metadata removed or areas redacted. They do not change your original files.
 
-Camera. Used when you choose to scan documents or capture images, including ID cards. Document Scanner uses the camera; it does not upload a camera feed to us.
+Embedded location. Location information inside a selected file may be read, shown, or removed when a tool needs it. FileAstra does not request access to your device's location.
 
-Photos. Used to import images you select and, with permission, save finished images to your photo library. Depending on the tool and permission available, the app may read associated details such as the original filename and capture date. It does not upload or build a remote index of your photo library.
+Passwords. PDF passwords are used on your device only for the operation you request. FileAstra does not send passwords to us. It does not store them in app preferences, saved Tasks, or the Files tab. The password fields in PDF Password are cleared after a successful operation. An unlocked output is a separate copy without the original password protection. A protected output keeps only the password you set. We cannot recover a password you forget.
 
-Files. Apple's document picker lets you choose files to open and locations for exported copies. A file provider may download a selected file from iCloud Drive or another service to make it available on your device.
+4. INFORMATION STORED ON YOUR DEVICE
 
-Notifications. Optional task-completion notifications are scheduled locally. They do not require a FileAstra push-notification server.
+FileAstra keeps the following information in its own storage on your device so that features work. None of it is sent to us.
 
-Clipboard. When you choose a Copy action, the selected text or information is placed on the system clipboard. Other apps you paste into, and Apple continuity features where enabled, may then receive it.
+- Preferences. This covers appearance, grid or list view, Auto-Clean, notifications, scanner options, job and multitasking settings, and similar choices.
+- Tasks and Jobs. This covers custom multi-step Task definitions, which contain tool steps but not files or passwords. It also covers basic status for interrupted jobs: the tool and title only, without file contents or file paths.
+- Files tab records. Each record holds an identifier, the file location, the tool that produced the file, and the time it was created. Generated files are kept in local app storage so you can find, preview, export, and delete them.
+- Saved signatures. Fill & Sign can save up to five signatures for reuse.
+- My Info. Fill & Sign can save details you choose to enter, such as your name, email address, phone number, and address, to fill forms faster.
+- Scanner drafts. An unfinished camera scan may be kept locally so you can resume it. It is removed when you finish or discard the scan.
+- Free task credits. The remaining number of free Pro exports is stored in the device Keychain. It is marked "this device only." It does not sync through iCloud Keychain and is not restored to a different device. A pending balance may be kept temporarily in app preferences until the Keychain update succeeds. Like other Keychain items, this counter may remain on the device after the app is deleted. It contains only a number.
+- Purchase status. Pending App Store purchase timestamps are stored locally so an interrupted purchase can be completed. Your Pro access is checked through Apple's StoreKit each time and is not stored as a separate FileAstra record.
 
-You can decline optional permissions and change camera, photo, and notification permissions in your device's Settings. Features that need a denied permission will be unavailable until it is allowed. Revoking permission does not automatically delete copies already imported or exported.
+Saved signatures and My Info are written with iOS "complete" file protection. That means they are encrypted while your device is locked.
 
-5. PURCHASES AND APPLE SERVICES
+The share extension copies files you share into storage that only FileAstra and its own extension can access, so the main app can receive them.
 
-Apple processes in-app purchases and restores through the App Store. FileAstra uses Apple's StoreKit framework to check purchase status and provide the appropriate access. Information available to the app includes product and transaction information, purchase dates, expiration dates where applicable, and revocation status.
+Shortcuts actions process the input you provide and return the result to your shortcut. The actions are Convert Images to PDF, Compress PDF Under Target KB, Strip Photo Metadata, and Edit with FileAstra. Other actions in that shortcut handle the result under their own rules.
 
-We do not receive your payment-card details or Apple Account password. The app does not send its StoreKit transactions to a FileAstra purchase-validation server. Apple separately handles payment information, purchase records, and related services under its own policies.
+5. PERMISSIONS AND YOUR CHOICES
 
-Purchases, restoration, downloading cloud-stored inputs, and opening external links can require an internet connection even though document processing takes place on your device.
+Camera. Used when you choose to scan documents, capture ID cards, capture a signature, or take photos inside a tool.
+
+Photos. FileAstra uses Apple's photo picker to import only the photos you select. Separately, the app may:
+
+- Ask for add-only access to save finished images to your library. Saved copies keep the original capture date where available.
+- Use read access, if you grant it, to read a Live Photo's motion when you choose a frame.
+- Use read access, if you have already granted it, to read the original filename of a photo you picked.
+
+FileAstra does not scan, index, or upload your photo library.
+
+Files. Apple's document picker lets you choose files to open and places to save exported copies. When you open a file in place from another app, FileAstra reads it there. Edits are saved as separate copies, not over your original. A file provider such as iCloud Drive may download a selected file so it is available on your device.
+
+Notifications. Optional and off by default. When enabled, notifications are scheduled locally, for example "Image to PDF complete." They do not include file names or contents. FileAstra does not use a push-notification server.
+
+Clipboard. FileAstra writes to the clipboard only when you tap a Copy action, and it does not read your clipboard. Apps you paste into, and Apple's Universal Clipboard where enabled, may receive what you copy.
+
+Background processing. When enabled in Multitasking settings, a job you started may continue briefly after you leave the app, as iOS allows. This processing is still local.
+
+You can decline optional permissions, and you can change camera, photo, and notification permissions at any time in iOS Settings. Features that need a denied permission will be unavailable until you allow it. Revoking a permission does not delete copies already imported or exported.
+
+6. PURCHASES AND APPLE SERVICES
+
+Apple processes in-app purchases, subscriptions, and restores through the App Store. FileAstra uses Apple's StoreKit framework on your device to check which products you own. That framework provides product identifiers, transaction and purchase dates, expiration or renewal status, and revocation status.
+
+We do not receive your name, email address, payment-card details, billing address, or Apple Account password. FileAstra does not send transactions to a server of its own. Apple may give developers sales and subscription reports through App Store Connect. We use those reports only for accounting, tax, fraud and refund handling, and running the business. Apple handles payment information and purchase records under its own policies.
+
+You manage or cancel subscriptions in your Apple Account settings, and FileAstra can open that page for you. Deleting the app does not cancel a subscription.
 
 Apple's App Store privacy information:
 https://www.apple.com/legal/privacy/data/en/app-store/
 
-6. DIAGNOSTICS, ADVERTISING, AND TRACKING
+7. DIAGNOSTICS, ADVERTISING, AND TRACKING
 
-FileAstra does not include third-party advertising, analytics, session-recording, or crash-reporting SDKs. We do not sell personal information, share it for cross-context behavioral advertising, access advertising identifiers, or track you across other companies' apps and websites.
+FileAstra does not include third-party advertising, analytics, attribution, session-recording, or crash-reporting SDKs. The app does not log the names or contents of your files.
 
-Apple may make crash reports, performance information, and aggregated app statistics available through its developer services, depending on your settings and the service involved. We may use information Apple makes available to understand reliability problems and improve FileAstra. This is separate from the app uploading your documents or running an independent analytics service.
+We do not:
 
-You can manage Apple's optional developer analytics sharing in Settings > Privacy & Security > Analytics & Improvements. Apple's explanation is available at:
+- sell personal information
+- share personal information for cross-context behavioural or targeted advertising
+- access the advertising identifier
+- use device identifiers to recognise you
+- build profiles about you
+- track you across other companies' apps or websites
+
+App Tracking Transparency is not requested because no tracking takes place.
+
+If you choose to share analytics with app developers in iOS, Apple may give us crash reports, performance data, and aggregated usage statistics through its developer services. That data does not include your documents. We use it only to find and fix reliability problems. You can control this in Settings > Privacy & Security > Analytics & Improvements. Apple's explanation:
 https://www.apple.com/legal/privacy/data/en/app-analytics/
 
-7. WHEN INFORMATION LEAVES YOUR DEVICE
+8. WHEN INFORMATION LEAVES YOUR DEVICE
 
-Saving and sharing. When you save a copy to Photos or Files, share it with another app or person, or return it to a shortcut, you choose the destination. That destination may sync or upload it. For example, iCloud Photos, iCloud Drive, or another file provider may store an exported copy in the cloud according to your settings. FileAstra does not control those copies after export.
+Information leaves your device only in the following situations.
 
-Support. If you email us, we receive your email address, any name you provide, your message, and any attachments or diagnostic details you choose to send. We use this information to answer you, investigate the reported issue, handle privacy requests, and maintain necessary records of those communications. Please avoid sending passwords, identity documents, or unredacted sensitive files unless they are needed for your request. A description or a redacted example is usually sufficient.
+Saving and sharing. When you save to Photos or Files, share with another app or person, use AirDrop, or return a result to a shortcut, you choose the destination. That destination may sync or upload the copy. Examples are iCloud Photos, iCloud Drive, or another file provider, each acting under its own settings. We do not control copies after you export them.
 
-Support email is handled through Gmail. Google processes email under its applicable terms and privacy practices:
+Contacting support. If you email us, we receive whatever you choose to send: your email address, any name you provide, your message, and any attachments.
+
+The in-app support option prepares a draft that you review before sending. The draft includes the app version, build number, iOS version, and device model, and you can edit or delete these. To offer you a choice of mail app, FileAstra checks on your device whether Gmail, Outlook, Spark, or Yahoo Mail is installed. This check is not sent anywhere. The email provider you send with, and the one we use (Google Gmail), process messages under their own terms. Google's privacy policy:
 https://policies.google.com/privacy
 
-Legal requirements. We may disclose information we actually hold, such as support correspondence, where required by law or necessary to establish or defend legal claims. We cannot disclose files that remain only on your device and have not been sent to us.
+Please do not send passwords, identity documents, or unredacted sensitive files unless they are truly needed. A description or a redacted example is usually enough.
 
-External services. Apple and the apps, file providers, and recipients you choose have their own privacy policies. Opening an external link also exposes the usual connection information, such as an IP address, to the destination website.
+External links. Opening a link, such as this policy, Apple's subscription page, our Instagram page, or a link found by the scanner, opens your browser or the relevant app. Like any website visit, this reveals connection information such as your IP address to that website, which handles it under its own policy.
 
-8. STORAGE, RETENTION, AND DELETION
+Legal requirements. We may disclose information we actually hold, such as support emails, if the law requires it, if a valid legal process requires it, or if it is necessary to establish, exercise, or defend legal claims. We cannot disclose files that stay only on your device, because we never receive them.
 
-Working files. FileAstra creates temporary inputs, previews, and outputs while processing. Cleanup can remove these files when they are no longer needed. The app also checks for older temporary files and abandoned share-extension imports using a 24-hour age threshold at relevant launch or access points. This is not a promise that every file is deleted exactly 24 hours after creation.
+Business transfer. If FileAstra is transferred to another operator, any support correspondence we hold may be transferred with it. It would remain protected under this policy or a policy that is at least as protective. We would give notice as described in section 14.
 
-Active use. Cleanup may wait while files are being processed, edited, previewed, or shared. Device suspension, interrupted operations, or deletion errors can delay cleanup.
+9. STORAGE, RETENTION, AND DELETION
 
-Files tab and retained copies. Some generated files remain in local app storage for later access. Files in temporary storage can disappear during cleanup or when iOS reclaims temporary space. Save important results to a destination you control. The Files tab is not a backup service.
+On your device
+
+Working files. FileAstra creates temporary inputs, previews, and outputs while processing. They are removed by cleanup when no longer needed. At startup, the app also removes working files and abandoned share-extension imports that are older than 24 hours. Share imports you have not yet accepted or dismissed are kept until you act on them. Cleanup waits while files are being processed, edited, previewed, or shared. Interruptions, device suspension, or errors can delay it. This is not a promise that every file is deleted exactly 24 hours after creation.
+
+Files tab. Generated results stay in local app storage until you delete them. The Files tab is not a backup service, so save important results to a destination you control.
 
 Your deletion controls:
 
-- Delete individual files from the Files tab, or use its delete control and confirm Purge All to remove files from the app's local output storage and working cache.
-- Use the cache-clearing control in Settings to remove working files. This is separate from clearing retained copies in the Files tab.
-- Enable Auto-Clean on Exit if you want working-cache cleanup when FileAstra moves into the background. This option is off by default. It does not clear every category of stored information and may wait for active work to finish.
-- Delete custom Tasks you no longer need. Purging files does not reset app preferences, task definitions, or purchase entitlements.
+- Delete individual results in the Files tab, or use Purge All to remove all generated results and working files.
+- Use the cache-clearing control in Settings to remove working files. This does not remove results listed in the Files tab.
+- Turn on Auto-Clean on Exit, which is off by default, to clear working files when FileAstra moves to the background. It waits until open tools are closed.
+- Delete saved signatures in Fill & Sign's signature manager, and edit or clear My Info.
+- Delete custom Tasks you no longer need.
 
-Pending share-extension imports have their own cleanup process. Clearing the Files tab does not guarantee immediate deletion of every pending import.
+Purge All and cache clearing do not remove saved signatures, My Info, preferences, Task definitions, the free-credit counter, or purchases.
 
-Deleting the app, rather than offloading it, removes its associated local app data as managed by iOS. This does not delete originals, exported copies in Photos or Files, recipients' copies, Apple purchase records, or existing backups. Deleting the app does not cancel a subscription.
+Deleting the app (not offloading it) removes its local app data as managed by iOS. The exception is Keychain items such as the free-credit counter, which iOS may keep. Deleting the app does not delete:
 
-FileAstra marks its managed temporary, retained-output, and share-import directories as excluded from device backup. Other data, such as preferences, may still be included by the operating system. Exported copies and earlier backups follow the settings and retention rules of their respective services.
+- your original files
+- copies exported to Photos or Files
+- copies held by recipients
+- Apple purchase records
+- existing device backups
 
-We retain support correspondence only for as long as needed to handle the request, related follow-up, and any applicable legal or dispute-resolution obligations. The relevant criteria are whether the matter remains open, whether the correspondence is still needed to resolve it, and whether a legal retention requirement applies. Diagnostic reports we obtain are kept only as needed to investigate and verify fixes for the relevant issues, subject to applicable legal obligations. Apple controls retention within its own services. You can ask us to delete information you sent us. Any required retention will be explained when applicable.
+Backups. FileAstra excludes the following from iCloud and computer backups: working files, the Files tab storage, share imports, scanner drafts, saved signatures, and My Info. App preferences and Task definitions may be included in device backups under your iOS settings. The free-credit counter is not transferred to another device.
 
-Local deletion uses the operating system's file-management mechanisms. It is not a guarantee of forensic erasure from every device, backup, or external service.
+Local deletion uses the operating system's normal file deletion. It cannot guarantee forensic erasure from flash storage, existing backups, or services you exported to.
 
-9. SECURITY AND PRIVACY TOOLS
+Information we hold
 
-FileAstra uses iOS app sandboxing and platform storage protections to limit access to its local files. We do not operate remote document storage or a remote document-recovery service. Device security also depends on factors such as your passcode, operating-system updates, backups, and the destinations you choose for exported files.
+We keep support correspondence only as long as needed to handle your request and any follow-up, and to meet legal, tax, or dispute-resolution obligations. Diagnostic information is kept only as long as needed to investigate and confirm a fix. Apple decides how long data is kept within its own services. You can ask us to delete information you sent us, and we will explain any retention the law requires.
 
-Wipe Metadata and redaction work on generated copies. They do not erase information from your original files, prior exports, backups, or copies already shared. Removing metadata does not remove information visibly printed in an image. Review the finished copy before sharing sensitive material.
+10. SECURITY
 
-No storage or transmission method can be guaranteed completely secure. We do not describe the app's local storage as an independently encrypted vault or promise that closing the app immediately destroys every copy.
+FileAstra relies on iOS app sandboxing and platform data protection to limit access to its local files. Saved signatures and My Info use complete file protection. Other app files use the iOS default data protection, which encrypts them until the device is first unlocked after a restart. The share extension can reach only the storage shared with FileAstra.
 
-10. PRIVACY RIGHTS AND REQUESTS
+FileAstra does not operate remote document storage, so there is no FileAstra server for your documents to be breached from. Your device's security also depends on things you control, such as your passcode, iOS updates, backups, and where you export files.
 
-You control the files kept on your device through the app and the device's settings. We cannot remotely retrieve, correct, or delete files that are stored only on your device.
+Wipe Metadata and redaction work on new copies. They do not remove information from originals, earlier exports, backups, or copies already shared. Removing metadata does not remove information visible in an image. Always review the finished copy before sharing sensitive material.
 
-For information you have sent us, contact karteeksheri.labs@gmail.com to request access, correction, or deletion, withdraw consent where processing relies on consent, or raise a complaint. Depending on the law applicable to you and the processing involved, you may also have rights to restrict processing, receive a portable copy, nominate someone to exercise rights on your behalf, or complain to a competent data-protection authority.
+No method of storage or transmission is completely secure. FileAstra is not an independently encrypted vault, and closing the app does not immediately destroy every copy.
 
-Right to object: Where applicable law provides this right, you may object to processing based on legitimate interests by contacting the same address.
+If we become aware of a security incident affecting personal information we hold, such as support correspondence, we will take reasonable steps to contain it. We will notify affected people and authorities where the law requires.
 
-We will respond within the period required by applicable law. We may ask for proportionate information to verify that a request concerns you, but you should not send a password or a complete identity document with your initial request. If we cannot fulfill a request, we will explain why and any applicable next steps.
+11. YOUR PRIVACY RIGHTS
 
-Where a legal basis is required, we process information as necessary to provide the features or support you request, with consent where required, to comply with legal obligations, or, where permitted, for legitimate interests in resolving support issues, maintaining reliability, and protecting legal rights. We do not use your document contents for advertising or make automated decisions about you with legal or similarly significant effects.
+Files that stay on your device are under your control through the app and iOS. We cannot see, retrieve, correct, or delete them remotely.
 
-11. INTERNATIONAL PROCESSING
+For information you have sent us, you can contact karteeksheri.labs@gmail.com to:
 
-Document processing happens on your device. If you contact us, your correspondence may be accessed in India and processed in other countries by the email service. Apple and services you choose for sharing may also process information internationally under their own arrangements. Where applicable law requires safeguards for transfers for which we are responsible, those requirements apply to our handling of the information. Contact us for information about the arrangements relevant to your request.
+- access the information or get a copy of it
+- correct it, update it, or complete it
+- delete it
+- withdraw consent where processing relies on consent, without affecting processing that already happened
+- object to processing based on legitimate interests, or restrict processing
+- receive the information in a portable format, where applicable
+- nominate a person to exercise your rights if you die or become incapacitated, where the law provides for this
+- raise a grievance or complaint
 
-12. CHILDREN'S PRIVACY
+Region-specific information:
 
-FileAstra is a general-purpose document utility and is not directed specifically at children. It does not require an account, ask for a birth date, or profile children for advertising. If a child sends us personal information through support and you believe it should be removed, a parent or guardian can contact us. We will address the request and any consent requirements under applicable law. Documents that remain solely on the device can be managed using the local deletion controls described above.
+- India (Digital Personal Data Protection Act, 2023). You may exercise the rights above. Our grievance contact is the email address in section 1. If you are not satisfied with our response, you may approach the Data Protection Board of India once its procedures apply.
+- European Economic Area, United Kingdom, and Switzerland. Where we process personal information we hold, we rely on the following legal bases:
+  - performing our service to you, for example answering a support request
+  - legal obligations
+  - your consent, where required
+  - our legitimate interests in supporting users, keeping FileAstra reliable, and protecting legal rights
+  You may complain to your local data-protection authority.
+- California and other US states. We do not sell or share personal information as those laws define the terms. We do not use or disclose sensitive personal information to infer characteristics about you. We will not discriminate against you for exercising your rights. Because we do not sell, share, or track, there is no opt-out to make, and the app does not need to act on Global Privacy Control or Do Not Track signals.
 
-13. CHANGES TO THIS POLICY
+We respond within the time the applicable law requires. We may ask for reasonable information to confirm that a request concerns you. Please do not send a password or a full identity document with your first request. If we cannot meet a request, we will explain why and tell you your options.
 
-We may update this policy when the app, our practices, or applicable requirements change. We will update the date at the top and make the revised policy available through the app's privacy-policy link once published. For material changes, we will provide additional notice and obtain consent where required before using information for a new purpose.
+FileAstra does not make automated decisions about you that have legal or similarly significant effects.
 
-14. CONTACT AND PRIVACY COMPLAINTS
+12. INTERNATIONAL PROCESSING
 
-For any question or complaint about this policy or FileAstra's handling of personal information:
+Document processing happens on your device. If you contact us, your correspondence may be accessed from India and stored by our email provider in other countries. Apple and the services you choose for sharing may process information internationally under their own arrangements. Where the law requires safeguards for transfers we are responsible for, we apply them. Contact us for details.
 
-Karteek Sheri
-FileAstra operator and privacy contact
-India
-karteeksheri.labs@gmail.com
+13. CHILDREN
 
-You may use the subject “FileAstra Privacy” so your request is easy to identify. You do not need to attach any document from the app to make a privacy request.
+FileAstra is a general-purpose document utility and is not directed at children. It has no accounts, does not ask for age or birth date, has no advertising, and does not profile anyone.
+
+We do not knowingly collect personal information from children through support. Where the law sets a minimum age, such as 18 in India, 13 in the United States, or the applicable age in the EEA or UK, that age applies. If a child has sent us personal information, a parent or guardian can ask us to delete it, and we will do so. Documents that remain on a device can be removed with the deletion controls in section 9.
+
+14. CHANGES TO THIS POLICY
+
+We may update this policy when the app, our practices, or the law changes. We will change the "Last updated" date and publish the revised policy at the link shown in the app. For material changes, we will also give notice in the app or in the App Store release notes. We will ask for your consent where the law requires it before using information in a new way. Earlier versions are available on request.
+
+15. SUMMARY
+
+- Your documents, photos, scans, signatures, and passwords are processed on your device and are never sent to us.
+- No account, no ads, no analytics or tracking SDKs, no selling or sharing of personal information.
+- Information leaves your device only when you export, share, open a link, use Apple services such as the App Store or iCloud, or email us.
+- You can delete local data in the app, and deleting the app removes its local data apart from the Keychain item described in section 9.
+- Contact karteeksheri.labs@gmail.com for any privacy question or request. You may use the subject "FileAstra Privacy." You do not need to attach any document from the app.
+
+This policy is provided in English. If it is translated and the versions conflict, the English version applies to the extent the law allows.
