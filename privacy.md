@@ -1,7 +1,7 @@
 FILEASTRA PRIVACY POLICY
 
-Effective date: 3 December 2026
-Last updated: 3 December 2026
+Effective date: 13 December 2026
+Last updated: 13 December 2026
 
 Your documents are yours. FileAstra processes the files you choose on your iPhone or iPad. It does not upload them to a FileAstra server, because FileAstra does not operate one. You do not need a FileAstra account. The app contains no advertising, no third-party analytics or crash-reporting SDKs, and no cross-app tracking.
 
@@ -25,7 +25,8 @@ This policy covers the FileAstra iOS and iPadOS app, its share extension, its Sh
 - FileAstra contains no code that sends your documents, photos, scans, extracted text, signatures, or passwords to us or to any server.
 - The app has no account system, no advertising, no analytics service, no remote configuration, and no server of its own for licence or purchase checks.
 - Tools run with Apple's on-device frameworks. Examples include Vision for text recognition, face framing, and document detection, PDFKit for PDF work, and Core Image and ImageIO for image processing.
-- The app's network activity is limited to the following: Apple's App Store services for purchases, Apple's file providers when you open a file stored in the cloud, and links or apps you choose to open.
+- The app's network activity is limited to the following: Apple's App Store services for purchases, prices, and your App Store country, Apple's file providers when you open a file stored in the cloud, and links or apps you choose to open.
+- On the purchase screen, the app checks on your device whether a network connection is available, so it can load App Store prices when you reconnect. This check does not contact any server.
 - FileAstra works in Airplane Mode for files already on your device.
 
 3. INFORMATION PROCESSED ON YOUR DEVICE
@@ -70,15 +71,18 @@ FileAstra keeps the following information in its own storage on your device so t
 - Files tab records. Each record holds an identifier, the file location, the tool that produced the file, and the time it was created. Generated files are kept in local app storage so you can find, preview, export, and delete them.
 - Saved signatures. Fill & Sign can save up to five signatures for reuse.
 - My Info. Fill & Sign can save details you choose to enter, such as your name, email address, phone number, and address, to fill forms faster.
-- Scanner drafts. An unfinished camera scan may be kept locally so you can resume it. It is removed when you finish or discard the scan.
-- Free task credits. The remaining number of free Pro exports is stored in the device Keychain. It is marked "this device only." It does not sync through iCloud Keychain and is not restored to a different device. A pending balance may be kept temporarily in app preferences until the Keychain update succeeds. Like other Keychain items, this counter may remain on the device after the app is deleted. It contains only a number.
-- Purchase status. Pending App Store purchase timestamps are stored locally so an interrupted purchase can be completed. Your Pro access is checked through Apple's StoreKit each time and is not stored as a separate FileAstra record.
+- Scanner drafts. An unfinished camera scan may be kept locally so you can resume it. It is removed when you finish or discard the scan, or when you use Purge All.
+- Free task credits. The remaining number of free Pro exports is stored in the device Keychain. It is marked "this device only." It does not sync through iCloud Keychain and is not restored to a different device. A pending balance may be kept temporarily in app preferences until the Keychain update succeeds. Like other Keychain items, this counter may remain on the device after the app is deleted. It contains only a number. The app also keeps small receipt files, each named with a random identifier and containing no file content, to record free exports already delivered so a credit is never charged twice.
+- Purchase records. Your Pro access is checked through Apple's StoreKit and is not stored as a separate FileAstra account record. To support purchases, the app keeps these small records in app preferences:
+  - Pending purchases. When a purchase is waiting for approval, such as Ask to Buy, the app stores the time of the request and the identifier of the product's most recent App Store transaction, so it can tell when the purchase completes.
+  - Saved prices. After the App Store provides prices, the app saves each plan's formatted price (for example, "$2.99"), your App Store country code (for example, "USA"), and the time they were fetched. These are shown only while the App Store cannot be reached, for up to 30 days and only for the same App Store country. Purchases always use current App Store prices.
+  - Week Pass timing. To measure Week Pass time reliably offline, the app stores a time record made of a date, the device's uptime, and an identifier that iOS generates for the current device start-up and replaces at every restart. It is used only to calculate remaining Week Pass time and is never used to identify you or your device.
 
 Saved signatures and My Info are written with iOS "complete" file protection. That means they are encrypted while your device is locked.
 
 The share extension copies files you share into storage that only FileAstra and its own extension can access, so the main app can receive them.
 
-Shortcuts actions process the input you provide and return the result to your shortcut. The actions are Convert Images to PDF, Compress PDF Under Target KB, Strip Photo Metadata, and Edit with FileAstra. Other actions in that shortcut handle the result under their own rules.
+Shortcuts actions process the input you provide and return the result to your shortcut. The actions are Convert Images to PDF, Compress PDF Under Target KB, Strip Photo Metadata (EXIF), and Edit with FileAstra. Other actions in that shortcut handle the result under their own rules.
 
 5. PERMISSIONS AND YOUR CHOICES
 
@@ -166,7 +170,7 @@ Your deletion controls:
 - Delete saved signatures in Fill & Sign's signature manager, and edit or clear My Info.
 - Delete custom Tasks you no longer need.
 
-Purge All and cache clearing do not remove saved signatures, My Info, preferences, Task definitions, the free-credit counter, or purchases.
+Purge All also removes scanner drafts and shared files you have not yet accepted. Both Purge All and the cache-clearing control also remove My Info. Neither removes saved signatures, preferences, Task definitions, the free-credit counter and its receipts, or purchases.
 
 Deleting the app (not offloading it) removes its local app data as managed by iOS. The exception is Keychain items such as the free-credit counter, which iOS may keep. Deleting the app does not delete:
 
@@ -176,7 +180,7 @@ Deleting the app (not offloading it) removes its local app data as managed by iO
 - Apple purchase records
 - existing device backups
 
-Backups. FileAstra excludes the following from iCloud and computer backups: working files, the Files tab storage, share imports, scanner drafts, saved signatures, and My Info. App preferences and Task definitions may be included in device backups under your iOS settings. The free-credit counter is not transferred to another device.
+Backups. FileAstra excludes the following from iCloud and computer backups: working files, the Files tab storage, share imports, scanner drafts, saved signatures, and My Info. App preferences, including the purchase records described in section 4, and Task definitions may be included in device backups under your iOS settings. The free-credit counter is not transferred to another device.
 
 Local deletion uses the operating system's normal file deletion. It cannot guarantee forensic erasure from flash storage, existing backups, or services you exported to.
 
@@ -186,7 +190,13 @@ We keep support correspondence only as long as needed to handle your request and
 
 10. SECURITY
 
-FileAstra relies on iOS app sandboxing and platform data protection to limit access to its local files. Saved signatures and My Info use complete file protection. Other app files use the iOS default data protection, which encrypts them until the device is first unlocked after a restart. The share extension can reach only the storage shared with FileAstra.
+FileAstra relies on iOS app sandboxing and platform data protection to limit access to its local files:
+
+- Saved signatures and My Info use complete file protection, so they cannot be read while the device is locked.
+- Working files, share imports, and scanner drafts use "complete unless open" protection. They become unreadable shortly after the device locks, except files that a running task already has open.
+- Files tab results and other app files use the iOS default data protection, which encrypts them until the device is first unlocked after a restart. This lets jobs you started finish in the background.
+
+The share extension can reach only the storage shared with FileAstra.
 
 FileAstra does not operate remote document storage, so there is no FileAstra server for your documents to be breached from. Your device's security also depends on things you control, such as your passcode, iOS updates, backups, and where you export files.
 
@@ -245,6 +255,7 @@ We may update this policy when the app, our practices, or the law changes. We wi
 - Your documents, photos, scans, signatures, and passwords are processed on your device and are never sent to us.
 - No account, no ads, no analytics or tracking SDKs, no selling or sharing of personal information.
 - Information leaves your device only when you export, share, open a link, use Apple services such as the App Store or iCloud, or email us.
+- Purchase helper records, such as saved App Store prices and Week Pass timing, stay on your device and are never sent to us.
 - You can delete local data in the app, and deleting the app removes its local data apart from the Keychain item described in section 9.
 - Contact karteeksheri.labs@gmail.com for any privacy question or request. You may use the subject "FileAstra Privacy." You do not need to attach any document from the app.
 
