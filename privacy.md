@@ -182,7 +182,7 @@ Your deletion controls:
 - Delete individual results or incoming copies in the Files tab, or use Purge All to remove all generated results, incoming copies and working files.
 - Use the cache-clearing control in Settings to remove working files. This leaves saved results and InputFiles copies in place.
 - Turn on Auto-Clean on Exit, which is off by default, to clear working files when FileAstra moves to the background. It waits until open tools are closed.
-- Delete saved signatures in Fill & Sign's signature manager, and edit or clear My Info in Fill & Sign. You can also choose Clear Fill & Sign My Info in Settings without clearing the temporary cache.
+- Delete saved signatures in Fill & Sign's signature manager, and edit or clear My Info in Fill & Sign. You can also delete My Info in the Files tab, under Fill & Sign › My Info, without clearing the temporary cache.
 - Delete custom Tasks you no longer need.
 
 Purge All also removes scanner drafts and shared files you have not yet accepted. Both Purge All and the cache-clearing control also remove My Info. Neither removes saved signatures, preferences, Task definitions, the free-credit counter and its receipts, or purchases.
