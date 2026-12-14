@@ -1,7 +1,7 @@
 FILEASTRA PRIVACY POLICY
 
 Effective date: 13 December 2026
-Last updated: 13 December 2026
+Last updated: 15 December 2026
 
 Your documents are yours. FileAstra processes the files you choose on your iPhone or iPad. It does not upload them to a FileAstra server, because FileAstra does not operate one. You do not need a FileAstra account. The app contains no advertising, no third-party analytics or crash-reporting SDKs, and no cross-app tracking.
 
@@ -69,6 +69,7 @@ FileAstra keeps the following information in its own storage on your device so t
 - Preferences. This covers appearance, grid or list view, Auto-Clean, notifications, scanner options, job and multitasking settings, and similar choices.
 - Tasks and Jobs. This covers custom multi-step Task definitions, which contain tool steps but not files or passwords. It also covers basic status for interrupted jobs: the tool and title only, without file contents or file paths.
 - Files tab records. Each record holds an identifier, the file location, the tool that produced the file, and the time it was created. Generated files are kept in local app storage so you can find, preview, export, and delete them.
+- Incoming files. When you open a file in FileAstra from the share sheet, Open In, or the "Edit with FileAstra" shortcut, the app keeps a copy in the Files tab under InputFiles, whether or not you edit it. The copy may contain sensitive details, even if you later remove metadata or black out part of the document in a separate result. Clearing temporary files and Auto-Clean do not delete InputFiles. Delete the copy in Files or use Purge All.
 - Saved signatures. Fill & Sign can save up to five signatures for reuse.
 - My Info. Fill & Sign can save details you choose to enter, such as your name, email address, phone number, and address, to fill forms faster.
 - Scanner drafts. An unfinished camera scan may be kept locally so you can resume it. It is removed when you finish or discard the scan, or when you use Purge All.
@@ -80,7 +81,7 @@ FileAstra keeps the following information in its own storage on your device so t
 
 Saved signatures and My Info are written with iOS "complete" file protection. That means they are encrypted while your device is locked.
 
-The share extension copies files you share into storage that only FileAstra and its own extension can access, so the main app can receive them.
+The share extension copies files you share into storage that only FileAstra and its own extension can access, so the main app can receive them. If an import fails, the share can stay queued so you can retry it or discard it. Discarding a queued share does not delete copies already saved in the Files tab.
 
 Shortcuts actions process the input you provide and return the result to your shortcut. The actions are Convert Images to PDF, Compress PDF Under Target KB, Strip Photo Metadata (EXIF), and Edit with FileAstra. Other actions in that shortcut handle the result under their own rules.
 
@@ -158,16 +159,16 @@ Business transfer. If FileAstra is transferred to another operator, any support 
 
 On your device
 
-Working files. FileAstra creates temporary inputs, previews, and outputs while processing. They are removed by cleanup when no longer needed. At startup, the app also removes working files and abandoned share-extension imports that are older than 24 hours. Share imports you have not yet accepted or dismissed are kept until you act on them. Cleanup waits while files are being processed, edited, previewed, or shared. Interruptions, device suspension, or errors can delay it. This is not a promise that every file is deleted exactly 24 hours after creation.
+Working files. FileAstra creates temporary inputs, previews, and outputs while processing. They are removed by cleanup when no longer needed. At startup, the app also removes working files and abandoned share-extension imports that are older than 24 hours. Share imports you have not yet accepted or dismissed are kept until you act on them or use Purge All. Cleanup waits while files are being processed, edited, previewed, or shared. Interruptions, device suspension, or errors can delay it. This is not a promise that every file is deleted exactly 24 hours after creation.
 
-Files tab. Generated results stay in local app storage until you delete them. The Files tab is not a backup service, so save important results to a destination you control.
+Files tab. Generated results and incoming copies under InputFiles stay in local app storage until you delete them. The Files tab is not a backup service, so save important results to a destination you control.
 
 Your deletion controls:
 
-- Delete individual results in the Files tab, or use Purge All to remove all generated results and working files.
-- Use the cache-clearing control in Settings to remove working files. This does not remove results listed in the Files tab.
+- Delete individual results or incoming copies in the Files tab, or use Purge All to remove all generated results, incoming copies and working files.
+- Use the cache-clearing control in Settings to remove working files. This leaves saved results and InputFiles copies in place.
 - Turn on Auto-Clean on Exit, which is off by default, to clear working files when FileAstra moves to the background. It waits until open tools are closed.
-- Delete saved signatures in Fill & Sign's signature manager, and edit or clear My Info.
+- Delete saved signatures in Fill & Sign's signature manager, and edit or clear My Info in Fill & Sign. You can also choose Clear Fill & Sign My Info in Settings without clearing the temporary cache.
 - Delete custom Tasks you no longer need.
 
 Purge All also removes scanner drafts and shared files you have not yet accepted. Both Purge All and the cache-clearing control also remove My Info. Neither removes saved signatures, preferences, Task definitions, the free-credit counter and its receipts, or purchases.
@@ -256,6 +257,7 @@ We may update this policy when the app, our practices, or the law changes. We wi
 - No account, no ads, no analytics or tracking SDKs, no selling or sharing of personal information.
 - Information leaves your device only when you export, share, open a link, use Apple services such as the App Store or iCloud, or email us.
 - Purchase helper records, such as saved App Store prices and Week Pass timing, stay on your device and are never sent to us.
+- Incoming files saved under InputFiles stay on your device until you delete them, even after you clear temporary files or create a redacted copy.
 - You can delete local data in the app, and deleting the app removes its local data apart from the Keychain item described in section 9.
 - Contact karteeksheri.labs@gmail.com for any privacy question or request. You may use the subject "FileAstra Privacy." You do not need to attach any document from the app.
 
