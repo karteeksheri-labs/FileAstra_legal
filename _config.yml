@@ -1,0 +1,15 @@
+title: FileAstra
+description: On-device PDF, document and photo tools for iPhone and iPad.
+baseurl: /FileAstra_legal
+url: https://karteeksheri-labs.github.io
+markdown: kramdown
+kramdown:
+  input: GFM
+  hard_wrap: false
+defaults:
+  - scope:
+      path: ""
+    values:
+      layout: default
+exclude:
+  - README.md
